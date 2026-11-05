@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+    ingestion-1:
+        image: sansalfian/ingestion-bi5:1.0.0
+        container_name: ingestion-bi5-job-1
+        restart: always
+        environment:
+            - START_DATE=2026-04-11
+            - END_DATE=2026-04-12
+        volumes:
+            - /home/sans/geonera/ingestion/resources:/app/resources
